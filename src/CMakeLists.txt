@@ -23,6 +23,3 @@ target_link_libraries(hopping_circle moteus::cpp)
 add_executable(single_hop single_hop.cc)
 target_link_libraries(single_hop moteus::cpp)
 
-# --- Force sensor (GPIO) ---
-add_executable(force_sensor force_sensor.cpp)
-target_link_libraries(force_sensor gpiod)
